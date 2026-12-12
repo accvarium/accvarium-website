@@ -1,0 +1,9 @@
+{
+  "languages": ["en", "tr", "fa"],
+  "default_language": "en",
+  "pages": ["index", "products", "solutions", "about", "contact"],
+  "email": "accvarium.co@gmail.com",
+  "phone_display": "+90 537 428 55 42",
+  "phone_e164": "+905374285542",
+  "whatsapp_number": "905374285542"
+}

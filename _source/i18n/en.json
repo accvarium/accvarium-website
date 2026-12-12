@@ -1,0 +1,382 @@
+{
+  "meta": {
+    "lang": "en",
+    "dir": "ltr",
+    "name": "English",
+    "short": "EN"
+  },
+  "common": {
+    "skip": "Skip to content",
+    "menu": "Menu",
+    "language": "Language",
+    "logo_alt": "Accvarium, Financial Ecosystem",
+    "nav": {
+      "index": "Home",
+      "products": "Products",
+      "solutions": "Solutions",
+      "about": "About Us",
+      "contact": "Contact Us"
+    },
+    "nav_cta": "Book a consultation",
+    "learn_more": "Learn more",
+    "cta_title": "Let’s talk about your business finances.",
+    "cta_text": "Tell us where you are today. We’ll help you find a clearer, smarter way forward.",
+    "cta_button": "Contact us",
+    "whatsapp": "Chat on WhatsApp",
+    "call": "Call us",
+    "footer_about": "A financial services, consulting, technology and education company, combining professional financial knowledge with innovation.",
+    "footer_company": "Company",
+    "footer_areas": "What we do",
+    "footer_contact": "Contact",
+    "area_finance": "Financial Services & Consulting",
+    "area_tech": "Technology, Software & AI",
+    "area_edu": "Accounting Education",
+    "rights": "All rights reserved.",
+    "tagline": "Empowering Your Financial Future.",
+    "yt_channel": "Visit our YouTube channel",
+    "yt_channel_soon": "YouTube channel link coming soon",
+    "yt_soon_title": "New lesson coming soon",
+    "yt_soon_text": "We’re preparing new accounting and finance lessons for our YouTube channel.",
+    "yt_watch": "Watch on YouTube",
+    "status_dev": "In development",
+    "skip_intro": "Skip intro"
+  },
+  "pages": {
+    "index": {
+      "title": "Accvarium | Financial Services, Technology & Accounting Education",
+      "description": "Accvarium combines professional financial services and consulting with technology, AI and accounting education.",
+      "hero_eyebrow": "Finance · Technology · Education",
+      "hero_title": "Financial expertise, <em>powered by technology</em> and shared through education.",
+      "hero_lead": "Accvarium helps businesses manage their finances with confidence, explores how technology and AI can make accounting smarter, and shares practical financial knowledge with everyone.",
+      "hero_primary": "Book a consultation",
+      "hero_secondary": "Watch our lessons",
+      "hero_meta": [
+        [
+          "Consulting",
+          "For every industry"
+        ],
+        [
+          "AI & software",
+          "In active development"
+        ],
+        [
+          "Education",
+          "Free lessons on YouTube"
+        ]
+      ],
+      "areas_eyebrow": "What we do",
+      "areas_title": "Three areas, one goal: your financial clarity.",
+      "areas_lead": "We bring together professional financial services, forward-looking technology and accounting education.",
+      "areas": [
+        {
+          "icon": "ledger",
+          "title": "Financial Services & Consulting",
+          "text": "Accounting, reporting and financial management for businesses across industries.",
+          "href": "solutions.html"
+        },
+        {
+          "icon": "ai",
+          "title": "Technology, Software & AI",
+          "text": "Developing smarter, automated approaches to accounting with AI, modern software and ERP.",
+          "href": "products.html#technology"
+        },
+        {
+          "icon": "edu",
+          "title": "Accounting Education",
+          "text": "Practical accounting and finance lessons, training videos and digital learning resources.",
+          "href": "products.html#education"
+        }
+      ],
+      "steps_eyebrow": "How we work",
+      "steps_title": "A clear path from first conversation to lasting results.",
+      "steps": [
+        [
+          "Understand",
+          "We learn how your business works and what you need from your finances."
+        ],
+        [
+          "Analyse",
+          "We review your accounts, reports and financial processes."
+        ],
+        [
+          "Improve",
+          "We recommend and put in place practical, tailored solutions."
+        ],
+        [
+          "Support",
+          "We stay alongside you as your business and needs grow."
+        ]
+      ],
+      "why_eyebrow": "Why Accvarium",
+      "why_title": "Professional knowledge. Forward-looking thinking.",
+      "why_lead": "We combine solid accounting expertise with a genuine curiosity about how technology can make finance simpler and smarter.",
+      "why_link": "About Accvarium",
+      "values": [
+        [
+          "Accuracy first",
+          "Careful, reliable work you can base decisions on."
+        ],
+        [
+          "Practical solutions",
+          "Advice shaped around your business, not a template."
+        ],
+        [
+          "Innovation",
+          "We actively explore AI and automation for finance."
+        ],
+        [
+          "Knowledge sharing",
+          "We believe financial knowledge should be accessible."
+        ]
+      ],
+      "edu_eyebrow": "Accounting Education",
+      "edu_title": "Learn accounting and finance with Accvarium.",
+      "edu_lead": "On our YouTube channel we share practical lessons on accounting, finance and business management. New videos are added regularly.",
+      "edu_all": "See all lessons"
+    },
+    "products": {
+      "title": "Products: Technology, AI & Education | Accvarium",
+      "description": "Accvarium’s technology, AI and software initiatives, and our accounting education resources and YouTube lessons.",
+      "hero_eyebrow": "Products",
+      "hero_title": "Technology and learning for the future of finance.",
+      "hero_lead": "We are building new tools for accounting and financial management, and sharing what we know through education.",
+      "tech_eyebrow": "Technology, Software & AI",
+      "tech_title": "Smarter, more efficient financial workflows.",
+      "tech_lead": "We are developing innovative approaches to accounting and financial management through technology and artificial intelligence.",
+      "tech_note": "These solutions are currently in research and development and are not yet commercially available. We will share updates here as they progress.",
+      "tech": [
+        {
+          "icon": "ai",
+          "title": "AI in accounting & finance",
+          "text": "Applying artificial intelligence to everyday accounting and finance processes."
+        },
+        {
+          "icon": "flow",
+          "title": "Automated workflows",
+          "text": "Exploring smarter, more efficient and automated financial workflows."
+        },
+        {
+          "icon": "code",
+          "title": "Financial software",
+          "text": "Developing modern financial software designed around real accounting needs."
+        },
+        {
+          "icon": "layers",
+          "title": "ERP solutions",
+          "text": "Building ERP solutions that connect finance with the rest of the business."
+        }
+      ],
+      "tech_cta": "Interested in our technology? Get in touch",
+      "edu_eyebrow": "Accounting Education",
+      "edu_title": "Accounting education and knowledge sharing.",
+      "edu_lead": "Education is an important part of Accvarium. We provide accounting and financial education and are growing this area step by step.",
+      "edu": [
+        {
+          "icon": "book",
+          "title": "Educational accounting content",
+          "text": "Clear explanations of accounting concepts and practice."
+        },
+        {
+          "icon": "chart",
+          "title": "Finance & business lessons",
+          "text": "Practical lessons on finance and business management."
+        },
+        {
+          "icon": "play",
+          "title": "Professional training videos",
+          "text": "Step-by-step training videos for learners and professionals."
+        },
+        {
+          "icon": "cloud",
+          "title": "Digital learning resources",
+          "text": "Resources you can use to keep learning at your own pace."
+        }
+      ],
+      "videos_title": "Our YouTube lessons",
+      "videos_lead": "Watch our latest accounting and finance videos."
+    },
+    "solutions": {
+      "title": "Solutions: Financial Services & Consulting | Accvarium",
+      "description": "Financial management, consulting, accounting, bookkeeping, reporting and process improvement for businesses across industries.",
+      "hero_eyebrow": "Solutions",
+      "hero_title": "Financial services and consulting for every kind of business.",
+      "hero_lead": "From day-to-day bookkeeping to financial strategy, we provide practical solutions tailored to how your business really works.",
+      "services_eyebrow": "Financial Services & Consulting",
+      "services_title": "How we help your business.",
+      "services": [
+        {
+          "icon": "compass",
+          "title": "Financial management & consulting",
+          "text": "Guidance on managing your finances, for businesses across different industries."
+        },
+        {
+          "icon": "ledger",
+          "title": "Accounting & bookkeeping",
+          "text": "Accurate, organised and up-to-date accounting records."
+        },
+        {
+          "icon": "chart",
+          "title": "Financial reporting & analysis",
+          "text": "Clear reports and analysis that show how your business is performing."
+        },
+        {
+          "icon": "flow",
+          "title": "Financial process improvement",
+          "text": "Simpler, more efficient financial processes with fewer errors."
+        },
+        {
+          "icon": "puzzle",
+          "title": "Tailored financial solutions",
+          "text": "Practical solutions designed around your specific business needs."
+        }
+      ],
+      "help_title": "Not sure what you need?",
+      "help_text": "Tell us about your business and we’ll suggest where to start.",
+      "steps_eyebrow": "Our approach",
+      "steps_title": "Practical, step by step.",
+      "steps": [
+        [
+          "Listen",
+          "We start by understanding your goals and challenges."
+        ],
+        [
+          "Review",
+          "We look closely at your current accounts and processes."
+        ],
+        [
+          "Recommend",
+          "We propose clear, practical improvements."
+        ],
+        [
+          "Support",
+          "We help you put them into practice and keep improving."
+        ]
+      ],
+      "ind_eyebrow": "Industries",
+      "ind_title": "For businesses across industries.",
+      "ind_lead": "Every industry has its own financial details. We adapt our work to yours.",
+      "industries": [
+        [
+          "Trade & distribution",
+          "Stock, purchasing, sales and margins."
+        ],
+        [
+          "Services",
+          "Projects, clients and profitability."
+        ],
+        [
+          "Manufacturing",
+          "Costs, production and inventory."
+        ],
+        [
+          "Startups & small businesses",
+          "Strong financial foundations from the start."
+        ]
+      ]
+    },
+    "about": {
+      "title": "About Us | Accvarium",
+      "description": "Accvarium is a financial services, consulting, technology and education company combining financial knowledge with innovation.",
+      "hero_eyebrow": "About Us",
+      "hero_title": "Where financial knowledge meets innovation.",
+      "hero_lead": "Accvarium is a professional financial services, consulting, technology and education company.",
+      "story_eyebrow": "Who we are",
+      "story_title": "A forward-looking finance company.",
+      "story_lead": "We believe the future of finance belongs to those who combine solid professional knowledge with technology and continuous learning.",
+      "story": [
+        "Our work starts with financial services and consulting: helping businesses keep accurate accounts, understand their numbers and improve the way they manage money.",
+        "At the same time, we look ahead. We are exploring how artificial intelligence, automation, modern software and ERP can make accounting smarter and more efficient.",
+        "And we share what we know. Through our educational content and our YouTube channel, we help learners and professionals build practical financial skills."
+      ],
+      "pillars_eyebrow": "Our three pillars",
+      "pillars_title": "What Accvarium stands for.",
+      "values_eyebrow": "Our values",
+      "values_title": "What guides our work.",
+      "values": [
+        [
+          "Integrity",
+          "Honest, transparent advice."
+        ],
+        [
+          "Precision",
+          "Careful work you can rely on."
+        ],
+        [
+          "Innovation",
+          "Always looking for a better way."
+        ],
+        [
+          "Education",
+          "Knowledge grows when it is shared."
+        ]
+      ],
+      "promise_eyebrow": "Our promise",
+      "quote": "“Our goal is to make finance clearer, smarter and more accessible for every business and every learner.”",
+      "quote_by": "The Accvarium team",
+      "promise": [
+        "Professional, reliable financial services",
+        "Solutions tailored to your business",
+        "Clear communication without jargon",
+        "Honest updates on what we are building",
+        "Strict confidentiality of your information"
+      ]
+    },
+    "contact": {
+      "title": "Contact Us | Accvarium",
+      "description": "Contact Accvarium by email, phone or WhatsApp about financial services, technology or accounting education.",
+      "hero_eyebrow": "Contact Us",
+      "hero_title": "Let’s talk.",
+      "hero_lead": "Send us a message, call us or chat with us on WhatsApp. We’ll get back to you as soon as possible.",
+      "form_title": "Send us a message",
+      "name": "Full name",
+      "name_err": "Please enter your name.",
+      "email": "Email",
+      "email_err": "Please enter a valid email address.",
+      "phone": "Phone",
+      "optional": "(optional)",
+      "interest": "I’m interested in",
+      "interest_placeholder": "Select an option",
+      "interest_err": "Please choose an option.",
+      "interests": [
+        "Financial services & consulting",
+        "Accounting & bookkeeping",
+        "Financial reporting & analysis",
+        "Technology, software & AI",
+        "Accounting education",
+        "Something else"
+      ],
+      "message": "How can we help?",
+      "message_err": "Please tell us a little about your needs.",
+      "consent": "I agree that Accvarium may contact me about my enquiry.",
+      "consent_err": "Please confirm so we can reply.",
+      "submit": "Send message",
+      "form_note": "Sending opens your email app with your message ready to send to Accvarium.",
+      "success": "<strong>Thank you.</strong> Your email app should now be open with your message. Just press send. If nothing opened, email us directly at",
+      "mail_subject": "Website enquiry",
+      "email_title": "Email",
+      "phone_title": "Phone & WhatsApp",
+      "yt_title": "Learn with us",
+      "yt_text": "Free accounting and finance lessons on our YouTube channel.",
+      "faq_eyebrow": "FAQ",
+      "faq_title": "Common questions",
+      "faq": [
+        [
+          "Which businesses do you work with?",
+          "We work with businesses across different industries and sizes, and tailor our services to each one’s needs."
+        ],
+        [
+          "Are your software and AI products available now?",
+          "Not yet. Our technology, AI and ERP solutions are in development. Contact us if you would like to hear about them as they progress."
+        ],
+        [
+          "Where can I find your educational content?",
+          "On our YouTube channel and in the education section of our Products page. We add new lessons regularly."
+        ],
+        [
+          "How do we get started?",
+          "Send us a message using the form, email us, or contact us by phone or WhatsApp. We’ll arrange a conversation about your needs."
+        ]
+      ]
+    }
+  }
+}

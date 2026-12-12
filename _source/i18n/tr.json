@@ -1,0 +1,382 @@
+{
+  "meta": {
+    "lang": "tr",
+    "dir": "ltr",
+    "name": "Türkçe",
+    "short": "TR"
+  },
+  "common": {
+    "skip": "İçeriğe geç",
+    "menu": "Menü",
+    "language": "Dil",
+    "logo_alt": "Accvarium, Finansal Ekosistem",
+    "nav": {
+      "index": "Ana Sayfa",
+      "products": "Ürünler",
+      "solutions": "Çözümler",
+      "about": "Hakkımızda",
+      "contact": "İletişim"
+    },
+    "nav_cta": "Görüşme talep edin",
+    "learn_more": "Daha fazla bilgi",
+    "cta_title": "İşletmenizin finansını konuşalım.",
+    "cta_text": "Bugün nerede olduğunuzu anlatın; daha net ve daha akıllı bir yol bulmanıza yardımcı olalım.",
+    "cta_button": "Bize ulaşın",
+    "whatsapp": "WhatsApp’tan yazın",
+    "call": "Bizi arayın",
+    "footer_about": "Profesyonel finans bilgisini teknoloji ve yenilikle birleştiren bir finansal hizmetler, danışmanlık, teknoloji ve eğitim şirketi.",
+    "footer_company": "Şirket",
+    "footer_areas": "Faaliyet alanlarımız",
+    "footer_contact": "İletişim",
+    "area_finance": "Finansal Hizmetler ve Danışmanlık",
+    "area_tech": "Teknoloji, Yazılım ve Yapay Zekâ",
+    "area_edu": "Muhasebe Eğitimi",
+    "rights": "Tüm hakları saklıdır.",
+    "tagline": "Finansal Geleceğinizi Güçlendiriyoruz.",
+    "yt_channel": "YouTube kanalımızı ziyaret edin",
+    "yt_channel_soon": "YouTube kanal bağlantısı yakında",
+    "yt_soon_title": "Yeni ders yakında",
+    "yt_soon_text": "YouTube kanalımız için yeni muhasebe ve finans dersleri hazırlıyoruz.",
+    "yt_watch": "YouTube’da izleyin",
+    "status_dev": "Geliştirme aşamasında",
+    "skip_intro": "Girişi geç"
+  },
+  "pages": {
+    "index": {
+      "title": "Accvarium | Finansal Hizmetler, Teknoloji ve Muhasebe Eğitimi",
+      "description": "Accvarium, profesyonel finansal hizmetleri ve danışmanlığı teknoloji, yapay zekâ ve muhasebe eğitimiyle birleştirir.",
+      "hero_eyebrow": "Finans · Teknoloji · Eğitim",
+      "hero_title": "<em>Teknolojiyle güçlenen</em>, eğitimle paylaşılan finansal uzmanlık.",
+      "hero_lead": "Accvarium, işletmelerin finanslarını güvenle yönetmesine yardımcı olur, teknolojinin ve yapay zekânın muhasebeyi nasıl daha akıllı hâle getirebileceğini araştırır ve pratik finans bilgisini herkesle paylaşır.",
+      "hero_primary": "Görüşme talep edin",
+      "hero_secondary": "Derslerimizi izleyin",
+      "hero_meta": [
+        [
+          "Danışmanlık",
+          "Her sektör için"
+        ],
+        [
+          "Yapay zekâ ve yazılım",
+          "Aktif geliştirme aşamasında"
+        ],
+        [
+          "Eğitim",
+          "YouTube’da ücretsiz dersler"
+        ]
+      ],
+      "areas_eyebrow": "Faaliyet alanlarımız",
+      "areas_title": "Üç alan, tek hedef: finansal netliğiniz.",
+      "areas_lead": "Profesyonel finansal hizmetleri, geleceğe dönük teknolojiyi ve muhasebe eğitimini bir araya getiriyoruz.",
+      "areas": [
+        {
+          "icon": "ledger",
+          "title": "Finansal Hizmetler ve Danışmanlık",
+          "text": "Farklı sektörlerdeki işletmeler için muhasebe, raporlama ve finansal yönetim.",
+          "href": "solutions.html"
+        },
+        {
+          "icon": "ai",
+          "title": "Teknoloji, Yazılım ve Yapay Zekâ",
+          "text": "Yapay zekâ, modern yazılım ve ERP ile muhasebeye daha akıllı ve otomatik yaklaşımlar geliştiriyoruz.",
+          "href": "products.html#technology"
+        },
+        {
+          "icon": "edu",
+          "title": "Muhasebe Eğitimi",
+          "text": "Pratik muhasebe ve finans dersleri, eğitim videoları ve dijital öğrenme kaynakları.",
+          "href": "products.html#education"
+        }
+      ],
+      "steps_eyebrow": "Nasıl çalışıyoruz",
+      "steps_title": "İlk görüşmeden kalıcı sonuçlara uzanan net bir yol.",
+      "steps": [
+        [
+          "Anlamak",
+          "İşletmenizin nasıl çalıştığını ve finansal ihtiyaçlarınızı öğreniyoruz."
+        ],
+        [
+          "Analiz etmek",
+          "Hesaplarınızı, raporlarınızı ve finansal süreçlerinizi inceliyoruz."
+        ],
+        [
+          "Geliştirmek",
+          "Size özel, pratik çözümler önerip hayata geçiriyoruz."
+        ],
+        [
+          "Destek olmak",
+          "İşletmeniz ve ihtiyaçlarınız büyüdükçe yanınızda kalıyoruz."
+        ]
+      ],
+      "why_eyebrow": "Neden Accvarium",
+      "why_title": "Profesyonel bilgi. Geleceğe dönük bakış.",
+      "why_lead": "Sağlam muhasebe uzmanlığını, teknolojinin finansı nasıl daha basit ve akıllı hâle getirebileceğine dair gerçek bir merakla birleştiriyoruz.",
+      "why_link": "Accvarium hakkında",
+      "values": [
+        [
+          "Önce doğruluk",
+          "Kararlarınıza dayanak olabilecek özenli ve güvenilir çalışma."
+        ],
+        [
+          "Pratik çözümler",
+          "Şablona değil, işletmenize göre şekillenen öneriler."
+        ],
+        [
+          "Yenilik",
+          "Finans için yapay zekâ ve otomasyonu aktif olarak araştırıyoruz."
+        ],
+        [
+          "Bilgi paylaşımı",
+          "Finansal bilginin herkes için erişilebilir olması gerektiğine inanıyoruz."
+        ]
+      ],
+      "edu_eyebrow": "Muhasebe Eğitimi",
+      "edu_title": "Accvarium ile muhasebe ve finans öğrenin.",
+      "edu_lead": "YouTube kanalımızda muhasebe, finans ve işletme yönetimi üzerine pratik dersler paylaşıyoruz. Düzenli olarak yeni videolar ekleniyor.",
+      "edu_all": "Tüm dersleri görün"
+    },
+    "products": {
+      "title": "Ürünler: Teknoloji, Yapay Zekâ ve Eğitim | Accvarium",
+      "description": "Accvarium’un teknoloji, yapay zekâ ve yazılım çalışmaları ile muhasebe eğitim kaynakları ve YouTube dersleri.",
+      "hero_eyebrow": "Ürünler",
+      "hero_title": "Finansın geleceği için teknoloji ve öğrenme.",
+      "hero_lead": "Muhasebe ve finansal yönetim için yeni araçlar geliştiriyor, bildiklerimizi eğitim yoluyla paylaşıyoruz.",
+      "tech_eyebrow": "Teknoloji, Yazılım ve Yapay Zekâ",
+      "tech_title": "Daha akıllı ve daha verimli finansal iş akışları.",
+      "tech_lead": "Teknoloji ve yapay zekâ aracılığıyla muhasebe ve finansal yönetime yenilikçi yaklaşımlar geliştiriyoruz.",
+      "tech_note": "Bu çözümler şu anda araştırma ve geliştirme aşamasındadır ve henüz ticari olarak sunulmamaktadır. Gelişmeleri burada paylaşacağız.",
+      "tech": [
+        {
+          "icon": "ai",
+          "title": "Muhasebe ve finansta yapay zekâ",
+          "text": "Yapay zekâyı günlük muhasebe ve finans süreçlerine uyguluyoruz."
+        },
+        {
+          "icon": "flow",
+          "title": "Otomatik iş akışları",
+          "text": "Daha akıllı, verimli ve otomatik finansal iş akışlarını araştırıyoruz."
+        },
+        {
+          "icon": "code",
+          "title": "Finansal yazılım",
+          "text": "Gerçek muhasebe ihtiyaçlarına göre tasarlanmış modern finansal yazılımlar geliştiriyoruz."
+        },
+        {
+          "icon": "layers",
+          "title": "ERP çözümleri",
+          "text": "Finansı işletmenin diğer birimleriyle bağlayan ERP çözümleri geliştiriyoruz."
+        }
+      ],
+      "tech_cta": "Teknolojimizle ilgileniyor musunuz? Bize ulaşın",
+      "edu_eyebrow": "Muhasebe Eğitimi",
+      "edu_title": "Muhasebe eğitimi ve bilgi paylaşımı.",
+      "edu_lead": "Eğitim, Accvarium’un önemli bir parçasıdır. Muhasebe ve finans eğitimi veriyor ve bu alanı adım adım büyütüyoruz.",
+      "edu": [
+        {
+          "icon": "book",
+          "title": "Eğitici muhasebe içerikleri",
+          "text": "Muhasebe kavramlarının ve uygulamalarının anlaşılır açıklamaları."
+        },
+        {
+          "icon": "chart",
+          "title": "Finans ve işletme dersleri",
+          "text": "Finans ve işletme yönetimi üzerine pratik dersler."
+        },
+        {
+          "icon": "play",
+          "title": "Profesyonel eğitim videoları",
+          "text": "Öğrenciler ve profesyoneller için adım adım eğitim videoları."
+        },
+        {
+          "icon": "cloud",
+          "title": "Dijital öğrenme kaynakları",
+          "text": "Kendi hızınızda öğrenmeye devam etmeniz için kaynaklar."
+        }
+      ],
+      "videos_title": "YouTube derslerimiz",
+      "videos_lead": "En yeni muhasebe ve finans videolarımızı izleyin."
+    },
+    "solutions": {
+      "title": "Çözümler: Finansal Hizmetler ve Danışmanlık | Accvarium",
+      "description": "Farklı sektörlerdeki işletmeler için finansal yönetim, danışmanlık, muhasebe, defter tutma, raporlama ve süreç iyileştirme.",
+      "hero_eyebrow": "Çözümler",
+      "hero_title": "Her tür işletme için finansal hizmetler ve danışmanlık.",
+      "hero_lead": "Günlük defter tutmadan finansal stratejiye kadar, işletmenizin gerçek işleyişine göre uyarlanmış pratik çözümler sunuyoruz.",
+      "services_eyebrow": "Finansal Hizmetler ve Danışmanlık",
+      "services_title": "İşletmenize nasıl yardımcı oluyoruz.",
+      "services": [
+        {
+          "icon": "compass",
+          "title": "Finansal yönetim ve danışmanlık",
+          "text": "Farklı sektörlerdeki işletmeler için finans yönetimi konusunda rehberlik."
+        },
+        {
+          "icon": "ledger",
+          "title": "Muhasebe ve defter tutma",
+          "text": "Doğru, düzenli ve güncel muhasebe kayıtları."
+        },
+        {
+          "icon": "chart",
+          "title": "Finansal raporlama ve analiz",
+          "text": "İşletmenizin performansını gösteren net raporlar ve analizler."
+        },
+        {
+          "icon": "flow",
+          "title": "Finansal süreç iyileştirme",
+          "text": "Daha basit, daha verimli ve daha az hatalı finansal süreçler."
+        },
+        {
+          "icon": "puzzle",
+          "title": "Size özel finansal çözümler",
+          "text": "İşletmenizin özel ihtiyaçlarına göre tasarlanmış pratik çözümler."
+        }
+      ],
+      "help_title": "Neye ihtiyacınız olduğundan emin değil misiniz?",
+      "help_text": "Bize işletmenizden bahsedin, nereden başlayacağınızı birlikte belirleyelim.",
+      "steps_eyebrow": "Yaklaşımımız",
+      "steps_title": "Pratik ve adım adım.",
+      "steps": [
+        [
+          "Dinlemek",
+          "Hedeflerinizi ve zorluklarınızı anlayarak başlıyoruz."
+        ],
+        [
+          "İncelemek",
+          "Mevcut hesaplarınızı ve süreçlerinizi yakından inceliyoruz."
+        ],
+        [
+          "Önermek",
+          "Net ve uygulanabilir iyileştirmeler öneriyoruz."
+        ],
+        [
+          "Destek olmak",
+          "Uygulamaya geçirmenize ve gelişmeye devam etmenize yardımcı oluyoruz."
+        ]
+      ],
+      "ind_eyebrow": "Sektörler",
+      "ind_title": "Farklı sektörlerdeki işletmeler için.",
+      "ind_lead": "Her sektörün kendine özgü finansal ayrıntıları vardır. Çalışmamızı sizinkine uyarlıyoruz.",
+      "industries": [
+        [
+          "Ticaret ve dağıtım",
+          "Stok, satın alma, satış ve kâr marjları."
+        ],
+        [
+          "Hizmet",
+          "Projeler, müşteriler ve kârlılık."
+        ],
+        [
+          "Üretim",
+          "Maliyetler, üretim ve envanter."
+        ],
+        [
+          "Girişimler ve küçük işletmeler",
+          "En başından sağlam finansal temeller."
+        ]
+      ]
+    },
+    "about": {
+      "title": "Hakkımızda | Accvarium",
+      "description": "Accvarium, finans bilgisini yenilikle birleştiren bir finansal hizmetler, danışmanlık, teknoloji ve eğitim şirketidir.",
+      "hero_eyebrow": "Hakkımızda",
+      "hero_title": "Finansal bilginin yenilikle buluştuğu yer.",
+      "hero_lead": "Accvarium, profesyonel bir finansal hizmetler, danışmanlık, teknoloji ve eğitim şirketidir.",
+      "story_eyebrow": "Biz kimiz",
+      "story_title": "Geleceğe dönük bir finans şirketi.",
+      "story_lead": "Finansın geleceğinin, sağlam profesyonel bilgiyi teknoloji ve sürekli öğrenmeyle birleştirenlere ait olduğuna inanıyoruz.",
+      "story": [
+        "Çalışmalarımız finansal hizmetler ve danışmanlıkla başlar: işletmelerin doğru hesap tutmasına, rakamlarını anlamasına ve parayı yönetme biçimlerini geliştirmesine yardımcı oluyoruz.",
+        "Aynı zamanda ileriye bakıyoruz. Yapay zekâ, otomasyon, modern yazılım ve ERP’nin muhasebeyi nasıl daha akıllı ve verimli hâle getirebileceğini araştırıyoruz.",
+        "Ve bildiklerimizi paylaşıyoruz. Eğitim içeriklerimiz ve YouTube kanalımız aracılığıyla öğrencilerin ve profesyonellerin pratik finans becerileri kazanmasına yardımcı oluyoruz."
+      ],
+      "pillars_eyebrow": "Üç temel alanımız",
+      "pillars_title": "Accvarium neyi temsil ediyor.",
+      "values_eyebrow": "Değerlerimiz",
+      "values_title": "Çalışmamıza yön verenler.",
+      "values": [
+        [
+          "Dürüstlük",
+          "Açık ve şeffaf tavsiye."
+        ],
+        [
+          "Titizlik",
+          "Güvenebileceğiniz özenli çalışma."
+        ],
+        [
+          "Yenilik",
+          "Her zaman daha iyi bir yol arayışı."
+        ],
+        [
+          "Eğitim",
+          "Bilgi paylaştıkça çoğalır."
+        ]
+      ],
+      "promise_eyebrow": "Sözümüz",
+      "quote": "“Amacımız, finansı her işletme ve her öğrenen için daha net, daha akıllı ve daha erişilebilir kılmak.”",
+      "quote_by": "Accvarium ekibi",
+      "promise": [
+        "Profesyonel ve güvenilir finansal hizmetler",
+        "İşletmenize özel çözümler",
+        "Teknik jargondan uzak, net iletişim",
+        "Geliştirdiklerimiz hakkında dürüst bilgilendirme",
+        "Bilgilerinizin sıkı bir şekilde gizli tutulması"
+      ]
+    },
+    "contact": {
+      "title": "İletişim | Accvarium",
+      "description": "Finansal hizmetler, teknoloji veya muhasebe eğitimi hakkında Accvarium ile e-posta, telefon ya da WhatsApp üzerinden iletişime geçin.",
+      "hero_eyebrow": "İletişim",
+      "hero_title": "Konuşalım.",
+      "hero_lead": "Bize mesaj gönderin, arayın veya WhatsApp’tan yazın. En kısa sürede size dönüş yapacağız.",
+      "form_title": "Bize mesaj gönderin",
+      "name": "Ad soyad",
+      "name_err": "Lütfen adınızı girin.",
+      "email": "E-posta",
+      "email_err": "Lütfen geçerli bir e-posta adresi girin.",
+      "phone": "Telefon",
+      "optional": "(isteğe bağlı)",
+      "interest": "İlgilendiğim konu",
+      "interest_placeholder": "Bir seçenek belirleyin",
+      "interest_err": "Lütfen bir seçenek belirleyin.",
+      "interests": [
+        "Finansal hizmetler ve danışmanlık",
+        "Muhasebe ve defter tutma",
+        "Finansal raporlama ve analiz",
+        "Teknoloji, yazılım ve yapay zekâ",
+        "Muhasebe eğitimi",
+        "Diğer"
+      ],
+      "message": "Size nasıl yardımcı olabiliriz?",
+      "message_err": "Lütfen ihtiyaçlarınızdan kısaca bahsedin.",
+      "consent": "Accvarium’un talebimle ilgili benimle iletişime geçmesini kabul ediyorum.",
+      "consent_err": "Size dönüş yapabilmemiz için lütfen onaylayın.",
+      "submit": "Mesajı gönder",
+      "form_note": "Gönder’e bastığınızda e-posta uygulamanız, mesajınız Accvarium’a gönderilmeye hazır şekilde açılır.",
+      "success": "<strong>Teşekkür ederiz.</strong> E-posta uygulamanız mesajınızla birlikte açılmış olmalı; yalnızca gönder’e basın. Hiçbir şey açılmadıysa bize doğrudan şu adresten yazın:",
+      "mail_subject": "Web sitesi talebi",
+      "email_title": "E-posta",
+      "phone_title": "Telefon ve WhatsApp",
+      "yt_title": "Bizimle öğrenin",
+      "yt_text": "YouTube kanalımızda ücretsiz muhasebe ve finans dersleri.",
+      "faq_eyebrow": "SSS",
+      "faq_title": "Sık sorulan sorular",
+      "faq": [
+        [
+          "Hangi işletmelerle çalışıyorsunuz?",
+          "Farklı sektör ve büyüklükteki işletmelerle çalışıyor, hizmetlerimizi her birinin ihtiyaçlarına göre uyarlıyoruz."
+        ],
+        [
+          "Yazılım ve yapay zekâ ürünleriniz şu anda kullanılabilir mi?",
+          "Henüz değil. Teknoloji, yapay zekâ ve ERP çözümlerimiz geliştirme aşamasındadır. Gelişmelerden haberdar olmak isterseniz bize ulaşın."
+        ],
+        [
+          "Eğitim içeriklerinizi nerede bulabilirim?",
+          "YouTube kanalımızda ve Ürünler sayfamızın eğitim bölümünde. Düzenli olarak yeni dersler ekliyoruz."
+        ],
+        [
+          "Nasıl başlayabiliriz?",
+          "Formu kullanarak bize mesaj gönderin, e-posta yazın ya da telefon veya WhatsApp üzerinden ulaşın. İhtiyaçlarınızı konuşmak için bir görüşme ayarlayalım."
+        ]
+      ]
+    }
+  }
+}
