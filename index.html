@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accvarium</title>
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <script>
+    (function () {
+      var langs = ["en", "tr", "fa"], pick = "en";
+      try {
+        var saved = localStorage.getItem("accvarium-lang");
+        if (saved && langs.indexOf(saved) > -1) pick = saved;
+        else {
+          var nav = (navigator.languages || [navigator.language || ""]);
+          for (var i = 0; i < nav.length; i++) {
+            var c = String(nav[i]).slice(0, 2).toLowerCase();
+            if (langs.indexOf(c) > -1) { pick = c; break; }
+          }
+        }
+      } catch (e) {}
+      location.replace(pick + "/index.html");
+    })();
+  </script>
+  <style>body{font-family:system-ui,sans-serif;background:#0E0758;color:#fff;display:grid;place-items:center;min-height:100vh;margin:0}a{color:#06BBFE}</style>
+</head>
+<body>
+  <p><a href="en/index.html" hreflang="en">English</a> · <a href="tr/index.html" hreflang="tr">Türkçe</a> · <a href="fa/index.html" hreflang="fa">فارسی</a></p>
+</body>
+</html>
